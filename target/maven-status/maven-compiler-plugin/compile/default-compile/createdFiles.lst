@@ -1,0 +1,5 @@
+com\example\demo\Person.class
+com\example\demo\PersonRestController.class
+com\example\demo\DemoApplication.class
+com\example\demo\HomeController.class
+com\example\demo\PersonService.class
