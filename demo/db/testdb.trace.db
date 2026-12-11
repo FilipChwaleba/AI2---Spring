@@ -1,0 +1,4 @@
+2026-12-11 01:23:21.079958+01:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Błąd składniowy w wyrażeniu SQL "[*]Page<Meteo> findByDateGreaterThanEqualAndLocation(@DateTimeFormat(pattern = ""yyyy-MM-dd"") Date date, Location location, Pageable pageable)"; oczekiwano "PREPARE"
+Syntax error in SQL statement "[*]Page<Meteo> findByDateGreaterThanEqualAndLocation(@DateTimeFormat(pattern = ""yyyy-MM-dd"") Date date, Location location, Pageable pageable)"; expected "PREPARE"; SQL statement:
+Page<Meteo> findByDateGreaterThanEqualAndLocation(@DateTimeFormat(pattern = "yyyy-MM-dd") Date date, Location location, Pageable pageable) [42001-252]
